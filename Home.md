@@ -11,6 +11,6 @@
 
 # Optional Onboard Features;
 * Bluetooth Module
-** Version 1 Board - HC05 module
-** Version 2 Board - HC05,06,07,09,SG133 modules
+  * Version 1 Board - HC05 module
+  * Version 2 Board - HC05,06,07,09,SG133 modules
 * External SPI flash - any flash in SOIC8wide package
