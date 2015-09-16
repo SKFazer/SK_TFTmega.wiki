@@ -24,8 +24,8 @@ Circuit board is available from http://dirtypcbs.com/
 [DirtyPCB - Current (black) board design - 32pin 2.2inch TFT](http://dirtypcbs.com/view.php?share=11087&accesskey=3cab0f51e83418498510e6ca49196ce7)
 
 ## Current partially assembled prototype;
-![Programmer, LCD & USB Power Cable](https://drive.google.com/file/d/0B-Bn_VSm_DmHb2JsWGJoUUZtU0U/view?usp=sharing)
+![Programmer, LCD & USB Power Cable](https://drive.google.com/open?id=0B-Bn_VSm_DmHb2JsWGJoUUZtU0U)
 
-![Front Face](https://drive.google.com/file/d/0B-Bn_VSm_DmHMDRyT0E5R0c3RkE/view?usp=sharing)
+![Front Face](https://drive.google.com/open?id=0B-Bn_VSm_DmHMDRyT0E5R0c3RkE)
 
-![Component Side](https://drive.google.com/file/d/0B-Bn_VSm_DmHWmRBZ0dhU0VvTms/view?usp=sharing)
+![Component Side](https://drive.google.com/open?id=0B-Bn_VSm_DmHWmRBZ0dhU0VvTms)
