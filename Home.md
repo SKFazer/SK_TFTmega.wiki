@@ -25,5 +25,7 @@ Circuit board is available from http://dirtypcbs.com/
 
 ## Current partially assembled prototype;
 ![Programmer, LCD & USB Power Cable](https://drive.google.com/file/d/0B-Bn_VSm_DmHb2JsWGJoUUZtU0U/view?usp=sharing)
+
 ![Front Face](https://drive.google.com/file/d/0B-Bn_VSm_DmHMDRyT0E5R0c3RkE/view?usp=sharing)
+
 ![Component Side](https://drive.google.com/file/d/0B-Bn_VSm_DmHWmRBZ0dhU0VvTms/view?usp=sharing)
